@@ -1,0 +1,7 @@
+{
+  "name": "CrownTab: Elite Pageant Tabulation",
+  "description": "A high-performance, real-time tabulation system for beauty pageants and talent competitions, featuring multi-event management, judge locking, and AI-powered contestant insights.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
